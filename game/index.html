@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockmaker's Last Minute — an escape room</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <section id="room-wrap">
+    <canvas id="room" width="960" height="640" aria-label="The clockmaker's room. Click objects to inspect them."></canvas>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="panel" hidden></div>
+  </section>
+  <aside id="sidebar">
+    <h1>The Clockmaker's<br><span>Last Minute</span></h1>
+    <p class="tagline">One room. Three locks. The great clock stopped at the minute that mattered.</p>
+    <div id="locks" aria-label="Door locks">
+      <div class="lock" id="lock-chain"><i>⛓</i><b>Chain lock</b><em>locked</em></div>
+      <div class="lock" id="lock-keypad"><i>⌨</i><b>Keypad lock</b><em>locked</em></div>
+      <div class="lock" id="lock-keyhole"><i>🗝</i><b>Keyhole</b><em>locked</em></div>
+    </div>
+    <h2>Inventory</h2>
+    <div id="inventory"></div>
+    <h2>Notebook</h2>
+    <p id="notebook">Click anything that catches your eye. Everything you need is in plain sight — if you read the room in the right order.</p>
+    <div id="controls">
+      <button id="hint-btn" type="button">Hint <kbd>H</kbd></button>
+      <button id="sound-btn" type="button">Sound: on</button>
+      <button id="reset-btn" type="button">Reset <kbd>R</kbd></button>
+    </div>
+    <p id="meta"><span id="timer">00:00</span> · <span id="moves">0</span> actions · mouse + keyboard</p>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
